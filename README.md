@@ -8,7 +8,9 @@
 ![Engine](https://img.shields.io/badge/Engine-RealityKit-F97316?style=for-the-badge&logo=apple&logoColor=white)
 ![Platform](https://img.shields.io/badge/Platform-iPadOS-F97316?style=for-the-badge&logo=apple&logoColor=white)
 ![Swift](https://img.shields.io/badge/Swift-F97316?style=for-the-badge&logo=swift&logoColor=white)
+
 [![Landing Page](https://img.shields.io/badge/%20Acessar%20Landing%20Page-F97316?style=for-the-badge&logo=github&logoColor=white)](https://marlonribasoficial.github.io/quantum-core-landingpage/)
+[![Baixar na App Store](https://img.shields.io/badge/%20Baixar%20na%20App%20Store-F97316?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/br/app/quantum-core-inside-the-atom/id6792081823?l=en-GB)
 
 </div>
 
