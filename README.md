@@ -8,6 +8,7 @@
 ![Engine](https://img.shields.io/badge/Engine-RealityKit-F97316?style=for-the-badge&logo=apple&logoColor=white)
 ![Platform](https://img.shields.io/badge/Platform-iPadOS-F97316?style=for-the-badge&logo=apple&logoColor=white)
 ![Swift](https://img.shields.io/badge/Swift-F97316?style=for-the-badge&logo=swift&logoColor=white)
+[![Landing Page](https://img.shields.io/badge/%20Acessar%20Landing%20Page-F97316?style=for-the-badge&logo=github&logoColor=white)](https://marlonribasoficial.github.io/quantum-core-landingpage/)
 
 </div>
 
