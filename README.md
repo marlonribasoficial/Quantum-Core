@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=".github/assets/banner.svg" width="100%" alt="O título QUANTUM CORE em duas linhas, em letras de pixel creme com sombra preta, sobre fundo escuro com um brilho laranja e um chão quadriculado em perspectiva. Embaixo, por dentro do átomo, em caixa alta espaçada, e a frase: acorde o Max, uma partícula fundamental por vez. À esquerda, o núcleo laranja de anéis concêntricos do ícone do app; à direita, a tela do dispositivo com o rosto do Max.">
+  <img src=".github/assets/banner.svg" width="100%" alt="O título QUANTUM CORE em duas linhas, em letras de pixel creme com sombra preta, sobre fundo escuro com um brilho laranja, e embaixo, em caixa alta espaçada, por dentro do átomo. No chão, um quadriculado laranja em perspectiva corre na direção de quem olha, e partículas amarelas, roxas, verdes e azuis surgem e desaparecem em lugares diferentes.">
 </p>
 
 <p align="center">
@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://apps.apple.com/br/app/quantum-core-inside-the-atom/id6792081823?l=en-GB"><img src=".github/assets/badge-app-store-ptbr.svg" height="54" alt="Baixar na App Store"></a>
+  <a href="https://apps.apple.com/br/app/quantum-core-inside-the-atom/id6792081823?l=en-GB"><img src=".github/assets/badge-app-store-ptbr.svg" width="162" alt="Baixar na App Store"></a>
 </p>
 
 <p align="center">
